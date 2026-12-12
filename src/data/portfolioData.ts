@@ -13,7 +13,7 @@ export interface WebsiteProject {
 }
 
 export const HERO_STATS = [
-  { value: 11, suffix: '+', label: 'Live Production Websites' },
+  { value: 12, suffix: '+', label: 'Live Production Websites' },
   { value: 500, suffix: '+', label: 'Creative & Digital Deliverables' },
   { value: 200, suffix: '+', label: 'Clients Served Worldwide' },
   { value: 6, suffix: ' Wks', label: 'Concept to Launch Timeline' },
@@ -37,6 +37,24 @@ export const WEBSITES: WebsiteProject[] = [
     stack: ['Next.js', 'TypeScript', 'Tailwind CSS', 'PostgreSQL', 'Paystack'],
     accentGradient: 'from-blue-600 via-indigo-700 to-slate-900',
     badgeText: 'EdTech SaaS',
+  },
+  {
+    id: 'vortex-apex',
+    number: '02',
+    title: 'VORTEX // APEX-01',
+    subtitle: 'Interactive 3D WebGL Hypercar Telemetry & Configurator',
+    category: 'SaaS & Platforms',
+    url: 'https://vortex-iota-eosin.vercel.app/',
+    summary:
+      'Scroll-driven real-time 3D WebGL 2.0 showcase and interactive studio configurator for an aero-electric hypercar—featuring clickable 3D aero inspection pins, structural X-ray mode, live track telemetry, and 360° camera presets.',
+    highlights: [
+      'Real-time WebGL 2.0 PBR studio with 360° orbit controls & camera presets (Front 3/4, Rear Aero, Top Down, Wheel & Brake)',
+      'Interactive 3D aero hotspot pins, Structural X-Ray scan mode & live track velocity telemetry',
+      'Custom exterior finish, lighting toggle, and interactive spec sheet studio',
+    ],
+    stack: ['Next.js', 'Three.js / WebGL 2.0', 'TypeScript', 'Tailwind CSS'],
+    accentGradient: 'from-cyan-700 via-blue-900 to-slate-950',
+    badgeText: '3D WebGL Studio',
   },
   {
     id: 'aurelia',
