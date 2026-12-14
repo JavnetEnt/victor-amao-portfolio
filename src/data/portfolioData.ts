@@ -13,7 +13,7 @@ export interface WebsiteProject {
 }
 
 export const HERO_STATS = [
-  { value: 12, suffix: '+', label: 'Live Production Websites' },
+  { value: 14, suffix: '+', label: 'Live Production Websites' },
   { value: 500, suffix: '+', label: 'Creative & Digital Deliverables' },
   { value: 200, suffix: '+', label: 'Clients Served Worldwide' },
   { value: 6, suffix: ' Wks', label: 'Concept to Launch Timeline' },
@@ -91,6 +91,42 @@ export const WEBSITES: WebsiteProject[] = [
     stack: ['Next.js', 'Prisma', 'Tailwind CSS', 'Paystack', 'Resend'],
     accentGradient: 'from-rose-900 via-slate-800 to-blue-950',
     badgeText: 'Clinic & Store',
+  },
+  {
+    id: 'swift3d',
+    number: '03',
+    title: 'Swift3D Logistics',
+    subtitle: 'Interactive 3D Delivery Showcase & Booking Platform',
+    category: 'SaaS & Platforms',
+    url: 'https://swift3d.vercel.app/',
+    summary:
+      'Interactive 3D logistics and express delivery web experience featuring a real-time 3D delivery vehicle showcase, tactile editorial UI, and an instant dispatch booking flow.',
+    highlights: [
+      'Interactive Three.js 3D delivery scooter/fleet model with smooth camera motion',
+      'Streamlined pickup-to-dropoff delivery booking and rate estimation workflow',
+      'High-contrast editorial design built in Next.js, TypeScript, and Tailwind CSS',
+    ],
+    stack: ['Next.js', 'Three.js / R3F', 'TypeScript', 'Tailwind CSS'],
+    accentGradient: 'from-blue-600 via-cyan-700 to-slate-950',
+    badgeText: '3D Logistics Web',
+  },
+  {
+    id: 'trustopath',
+    number: '04',
+    title: 'TrustoPath',
+    subtitle: 'Modern Web Platform & Digital Service Experience',
+    category: 'E-Commerce & Corporate',
+    url: 'https://trustopath-web.vercel.app/',
+    summary:
+      'Clean, conversion-focused web platform engineered with responsive layouts, clear service storytelling, and fast edge delivery on Vercel.',
+    highlights: [
+      'Structured user journey engineered for clarity, trust, and rapid lead conversion',
+      'Fully responsive mobile-first architecture with smooth interactive transitions',
+      'Fast production deployment on Vercel with modern Next.js and Tailwind CSS',
+    ],
+    stack: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS'],
+    accentGradient: 'from-indigo-700 via-blue-800 to-slate-950',
+    badgeText: 'Web Platform',
   },
   {
     id: 'javnet-main',
